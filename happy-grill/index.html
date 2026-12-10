@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Happy Grill Restaurant — a proposed premium grill-house website demo in Florida, Roodepoort.">
+  <meta name="theme-color" content="#171715">
+  <title>Happy Grill Restaurant | Good Food. Great Moments.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="demo-ribbon">WEBSITE CONCEPT DEMO · SAMPLE MENU & PRICES</div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Happy Grill home">
+      <span class="brand-mark">HG</span>
+      <span class="brand-copy"><strong>HAPPY GRILL</strong><small>RESTAURANT</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#top" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">Our Story</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#contact" class="nav-link">Find Us</a>
+    </nav>
+
+    <a class="header-cta" href="#menu">Explore Menu <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-image" role="img" aria-label="A selection of freshly grilled food"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content page-width">
+        <p class="eyebrow"><span></span> FLAVOUR THAT BRINGS PEOPLE TOGETHER</p>
+        <h1 id="heroTitle">Good food.<br><em>Great moments.</em></h1>
+        <p class="hero-description">Gather around the table and enjoy the simple pleasure of food made for sharing.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">Discover our menu <span>↗</span></a>
+          <a class="text-link" href="#about">A little about us <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>MADE FOR THE LOVE OF GOOD FOOD</span></div>
+      </div>
+      <div class="hero-side-label">FLORIDA · ROODEPOORT</div>
+    </section>
+
+    <section class="intro section-pad" id="about">
+      <div class="page-width intro-grid">
+        <div>
+          <p class="eyebrow eyebrow-dark"><span></span> WELCOME TO HAPPY GRILL</p>
+          <h2 class="section-title">A place for<br><em>good company.</em></h2>
+        </div>
+        <div class="intro-copy">
+          <p class="lead">Great meals have a way of bringing people closer.</p>
+          <p>Happy Grill is presented here as a welcoming neighbourhood grill-house concept — a place to enjoy satisfying food, relaxed moments and time around the table.</p>
+          <p class="demo-note">This is proposed website copy for demonstration. The restaurant's own story and details should be confirmed with the owner before launch.</p>
+          <a class="underlined-link" href="#experience">Discover the experience <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="page-width">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> SOMETHING FOR EVERY CRAVING</p>
+            <h2 class="section-title light-title">The menu<span class="accent-dot">.</span></h2>
+          </div>
+          <p class="heading-aside">A sample menu to demonstrate the ordering experience. Items and prices are illustrative, not the restaurant's confirmed menu.</p>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="category-tabs" role="group" aria-label="Filter menu">
+            <button class="category-tab active" data-category="all" aria-pressed="true">All items</button>
+            <button class="category-tab" data-category="grill" aria-pressed="false">From the grill</button>
+            <button class="category-tab" data-category="burgers" aria-pressed="false">Burgers</button>
+            <button class="category-tab" data-category="sides" aria-pressed="false">Sides</button>
+            <button class="category-tab" data-category="drinks" aria-pressed="false">Drinks</button>
+          </div>
+          <span class="sample-label">DEMO MENU</span>
+        </div>
+
+        <div class="menu-grid" id="menuGrid" aria-live="polite">
+          <!-- Menu cards are rendered by JavaScript. -->
+        </div>
+        <p class="menu-footnote">* Sample items and prices are for demonstration only and must be replaced with the restaurant's approved menu.</p>
+      </div>
+    </section>
+
+    <section class="experience section-pad" id="experience">
+      <div class="page-width experience-grid">
+        <div class="experience-image">
+          <div class="image-caption"><span>01 / 03</span><strong>Made for sharing</strong></div>
+        </div>
+        <div class="experience-copy">
+          <p class="eyebrow eyebrow-dark"><span></span> MORE THAN A MEAL</p>
+          <h2 class="section-title">Come hungry.<br><em>Leave happy.</em></h2>
+          <p>Whether you're meeting friends, enjoying a family meal or picking up something delicious on the way home, there's room at the table.</p>
+          <div class="service-list">
+            <div><span class="service-icon">01</span><span><strong>Dine in</strong><small>Take a seat and enjoy the moment.</small></span></div>
+            <div><span class="service-icon">02</span><span><strong>Takeaway</strong><small>Your favourites, ready to take along.</small></span></div>
+            <div><span class="service-icon">03</span><span><strong>Delivery</strong><small>Enjoy a meal from the comfort of home.</small></span></div>
+          </div>
+          <p class="demo-note">Service options shown are part of this demo and need confirmation before the site goes live.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-band">
+      <div class="page-width visit-inner">
+        <div><p class="eyebrow"><span></span> YOUR NEXT MEAL STARTS HERE</p><h2>Let's make it<br><em>a happy one.</em></h2></div>
+        <a class="button button-light" href="#contact">Plan your visit <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="page-width contact-grid">
+        <div>
+          <p class="eyebrow eyebrow-dark"><span></span> COME FIND US</p>
+          <h2 class="section-title">We'll save<br><em>you a seat.</em></h2>
+          <p class="contact-intro">Find Happy Grill in Florida, Roodepoort. Use the map link below to get directions.</p>
+          <div class="contact-detail">
+            <span class="detail-label">ADDRESS</span>
+            <p>3rd Avenue, Florida,<br>Roodepoort, 1710, South Africa</p>
+          </div>
+          <div class="contact-detail">
+            <span class="detail-label">PHONE & HOURS</span>
+            <p class="muted">To be confirmed with the restaurant.</p>
+          </div>
+          <a class="underlined-link" href="https://www.google.com/maps/search/?api=1&query=Happy+Grill+Restaurant%2C+3rd+Avenue%2C+Florida%2C+Roodepoort%2C+South+Africa" target="_blank" rel="noopener">Get directions <span>↗</span></a>
+        </div>
+        <div class="map-panel">
+          <div class="map-topline"><span>HAPPY GRILL RESTAURANT</span><span>FLORIDA, GP</span></div>
+          <div class="map-art">
+            <div class="map-road road-one"></div><div class="map-road road-two"></div><div class="map-road road-three"></div>
+            <div class="map-pin"><span>HG</span></div>
+            <div class="map-label">3rd Avenue<br><small>Florida, Roodepoort</small></div>
+          </div>
+          <div class="map-bottom"><span>RWH6+7F ROODEPOORT</span><a href="https://www.google.com/maps/search/?api=1&query=RWH6%2B7F+Roodepoort" target="_blank" rel="noopener">OPEN MAP ↗</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-top">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark">HG</span><span class="brand-copy"><strong>HAPPY GRILL</strong><small>RESTAURANT</small></span></a>
+      <p>Good Food. Great Moments.</p>
+      <a href="#top" class="back-top">BACK TO TOP ↑</a>
+    </div>
+    <div class="page-width footer-bottom"><span>© <span id="year"></span> Happy Grill Restaurant</span><span>Website concept demo · Not an official restaurant website</span></div>
+  </footer>
+
+  <div class="cart-launcher" id="cartLauncher">
+    <button class="cart-button" id="openCart" aria-label="Open shopping cart">Your order <span class="cart-count" id="cartCount">0</span><span>↗</span></button>
+  </div>
+
+  <div class="cart-overlay" id="cartOverlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your order" aria-hidden="true">
+    <div class="cart-header"><div><p class="eyebrow eyebrow-dark">HAPPY GRILL</p><h2>Your order</h2></div><button class="icon-button" id="closeCart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Your basket is waiting for something delicious.</p></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Estimated total</span><strong id="cartTotal">R0.00</strong></div>
+      <p class="cart-disclaimer">Demo checkout only. No payment will be taken.</p>
+      <button class="button button-primary checkout-button" id="checkoutButton" disabled>Continue to checkout <span>→</span></button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkoutModal" hidden>
+    <section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="icon-button modal-close" id="closeCheckout" aria-label="Close checkout">×</button>
+      <p class="eyebrow eyebrow-dark">DEMO CHECKOUT</p>
+      <h2 id="checkoutTitle">Almost there.</h2>
+      <p class="muted">Choose how you'd like to enjoy your order. This demo does not send orders or process payments.</p>
+      <form id="checkoutForm">
+        <label for="customerName">Your name</label>
+        <input id="customerName" name="customerName" type="text" placeholder="Enter your name" required>
+        <label for="serviceType">How would you like your order?</label>
+        <select id="serviceType" name="serviceType" required>
+          <option value="Dine in">Dine in</option><option value="Takeaway">Takeaway</option><option value="Delivery (demo)">Delivery (demo)</option>
+        </select>
+        <button class="button button-primary checkout-button" type="submit">Review demo order <span>→</span></button>
+      </form>
+      <div class="checkout-result" id="checkoutResult" hidden></div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
